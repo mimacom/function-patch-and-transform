@@ -17,15 +17,14 @@ on:
 
 env:
   # Common versions
-  GO_VERSION: '1.27.4'
+  GO_VERSION: '1.27.5'
   GOLANGCI_VERSION: 'v2.15.0'
   DOCKER_BUILDX_VERSION: 'v0.39.1'
 
   # These environment variables are important to the Crossplane CLI install.sh
   # script. They determine what version it installs.
-  XP_CHANNEL: stable  # TODO(negz): Pin to stable once v1.14 is released.
-
-  XP_VERSION: current # TODO(negz): Pin to stable once v1.14 is released.
+  XP_CHANNEL: stable   # TODO(negz): Pin to stable once v1.14 is released.
+  XP_VERSION: 'v2.5.1'
 
   # This CI job will automatically push new builds to xpkg.upbound.io if the
   # XPKG_ACCESS_ID and XPKG_TOKEN secrets are set in the GitHub respository (or
